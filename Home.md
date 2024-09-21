@@ -91,13 +91,17 @@ If more disk space is needed for importing device images (e.g., Cisco CSR1000v o
 Increasing RAM and processor cores in the VM settings will improve the performance of larger topologies.  
 
 ## 4. Conclusion and Reasoning
-Disk Space Modification: Allocating sufficient disk space is critical for the storage of various device images and configurations required for networking emulation. For EVE-NG, a minimum of 100 GB is recommended to store multiple network device templates.
+**Disk Space Modification:**  
+Allocating sufficient disk space is critical for the storage of various device images and configurations required for networking emulation. For EVE-NG, a minimum of 100 GB is recommended to store multiple network device templates.
 
-Memory and Processor Increase: Adjusting RAM and CPU cores is necessary for running complex topologies, especially with routers, firewalls, and switch images. The setup with 12 GB of RAM and 4 cores ensures stable operation.
+**Memory and Processor Increase:**  
+Adjusting RAM and CPU cores is necessary for running complex topologies, especially with routers, firewalls, and switch images. The setup with 12 GB of RAM and 4 cores ensures stable operation.
 
-Bridged Network Configuration: Using a bridged adapter allows the VM to communicate on the same network as the host machine with its own static IP address. This allows for easier management and remote access.
+**Bridged Network Configuration:**  
+Using a bridged adapter allows the VM to communicate on the same network as the host machine with its own static IP address. This allows for easier management and remote access.
 
-Post-Installation Maintenance: Regular updates and upgrades are necessary to keep the system secure and to ensure compatibility with the latest network device images.
+**Post-Installation Maintenance:**  
+Regular updates and upgrades are necessary to keep the system secure and to ensure compatibility with the latest network device images.
 
 ## 5. References
 EVE-NG Documentation: https://www.eve-ng.net/
