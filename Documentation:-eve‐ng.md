@@ -60,7 +60,8 @@ This is the static IP configuration I found to be the most logical for my networ
 * DNS: 8.8.8.8
 * Secondary DNS: 8.8.4.4  
 
-IF! you were unable to configure the network settings, run these two lines:  
+> [!TIP]
+> IF you were unable to configure the network settings, run these two lines:  
 ```
 rm -f /opt/ovf/.configure  
 su -  
