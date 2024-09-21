@@ -1,4 +1,4 @@
-# Setup on EVE-NG on Windows 10 Pro with VMware Workstation 17
+# Setup of EVE-NG on Windows 10 Pro with VMware Workstation 17
 ## 1. Introduction
 This document outlines the procedure for setting up EVE-NG (Emulated Virtual Environment - Next Generation) on a DELL Inspiron 15 workstation running Windows 10 using VMWare Workstation 17 as the virtualization platform. The VM configuration includes adjustments for disk space, memory, and processors to optimize performance for networking emulation environments. Additionally, networking is configured for a static IP address using bridged mode to ensure the virtual machine is accessible over the local network.
 
